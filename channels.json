@@ -1,5 +1,17 @@
 [
   {
+    "name": "ART",
+    "category": "ART",
+    "logo": "",
+    "url": "http://185.23.80.23:8080/ART/index.m3u8"
+  },
+  {
+    "name": "ART",
+    "category": "ART",
+    "logo": "",
+    "url": "http://89.104.114.24:8080/art/index.m3u8"
+  },
+  {
     "name": "MBC 1 (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/CiA3plN.png",
@@ -10,18 +22,6 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/CiA3plN.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
-  },
-  {
-    "name": "MBC 1 USA (1080p) [Geo-blocked]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/CiA3plN.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8"
-  },
-  {
-    "name": "MBC 3 USA (1080p) [Geo-blocked]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/PVt8OPN.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
   },
   {
     "name": "MBC 4 (1080p)",
@@ -36,12 +36,6 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
   },
   {
-    "name": "MBC Bollywood (1080p) [Geo-blocked]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/TTAGFHG.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
-  },
-  {
     "name": "MBC Drama (United Arab Emirates) (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/g5PWnqp.png",
@@ -52,12 +46,6 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/g5PWnqp.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
-  },
-  {
-    "name": "MBC FM (1080p)",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lF8UxvR.png",
-    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
   },
   {
     "name": "MBC Iraq (1080p)",
@@ -96,10 +84,82 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
   },
   {
-    "name": "MBC Persia",
+    "name": "MBC+ Drama (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+  },
+  {
+    "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/xGDjlp5.png",
+    "url": "http://45.63.116.205/hls/stream1.m3u8"
+  },
+  {
+    "name": "Rotana Tarab Jordan City View (720p) [Not 24/7]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/NjgOBts.png",
+    "url": "http://45.63.116.205/hls3/stream1.m3u8"
+  },
+  {
+    "name": "MBC 1 USA",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8"
+  },
+  {
+    "name": "MBC 3 USA",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+  },
+  {
+    "name": "MBC America",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8"
+  },
+  {
+    "name": "MBC Bollywood",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
+  },
+  {
+    "name": "MBC Brasil TV",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://play.mbcbrasil.tv.br/playlist.m3u8"
+  },
+  {
+    "name": "MBC Drama",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "http://mytv.dothome.co.kr/ch/catv/26.php"
+  },
+  {
+    "name": "MBC FM",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
+  },
+  {
+    "name": "MBC FM",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51681c87f8ad/index.m3u8"
+  },
+  {
+    "name": "MBC Masr",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "MBC Net",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "http://mytv.dothome.co.kr/ch/catv/28.php"
   },
   {
     "name": "MBC Persia",
@@ -108,10 +168,28 @@
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
-    "name": "MBC+ Drama (1080p)",
+    "name": "MBC Persia",
     "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lxWdjXG.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+  },
+  {
+    "name": "MBC TV",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
+  },
+  {
+    "name": "MBC TV",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://fta.ektv.in/live/667/master.m3u8"
+  },
+  {
+    "name": "MBC TV",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://samitaorigin.tangotv.in/MBCTV/SAMITAORIGIN/index.m3u8"
   },
   {
     "name": "Rotana Cinema KSA (540p)",
@@ -138,51 +216,69 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
   },
   {
-    "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/xGDjlp5.png",
-    "url": "http://45.63.116.205/hls/stream1.m3u8"
+    "name": "OSN",
+    "category": "OSN",
+    "logo": "",
+    "url": "http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8"
   },
   {
-    "name": "Rotana Tarab Jordan City View (720p) [Not 24/7]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/NjgOBts.png",
-    "url": "http://45.63.116.205/hls3/stream1.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA (1080p)",
+    "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
-    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "logo": "",
+    "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA",
+    "category": "beIN Sports",
+    "logo": "",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
-    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
+    "logo": "",
+    "url": "https://bein-xtra-xumo.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "",
     "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   },
   {
-    "name": "beIN Sports 1 Turk (1080p)",
+    "name": "beIN Sports 1 Turk",
     "category": "beIN Sports",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+    "logo": "",
     "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad"
   },
   {
-    "name": "beIN Sports English 1 (576p)",
+    "name": "beIN Sports English 1",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/uqVwDrB.png",
+    "logo": "",
     "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
   },
   {
-    "name": "beIN Sports English 2 (576p)",
+    "name": "beIN Sports English 2",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/dWNbCyx.png",
+    "logo": "",
     "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
   },
   {
-    "name": "beIN Sports English 3 (576p)",
+    "name": "beIN Sports English 3",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/7bxQaJI.png",
+    "logo": "",
     "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
   }
 ]
