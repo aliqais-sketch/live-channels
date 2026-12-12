@@ -1,1 +1,188 @@
-[]
+[
+  {
+    "name": "MBC 1 (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/CiA3plN.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8"
+  },
+  {
+    "name": "MBC 1 Egypt (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/CiA3plN.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
+  },
+  {
+    "name": "MBC 1 USA (1080p) [Geo-blocked]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/CiA3plN.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8"
+  },
+  {
+    "name": "MBC 3 USA (1080p) [Geo-blocked]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/PVt8OPN.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+  },
+  {
+    "name": "MBC 4 (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/BcXASJp.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
+  },
+  {
+    "name": "MBC 5 (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/fRWaDyF.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
+  },
+  {
+    "name": "MBC Bollywood (1080p) [Geo-blocked]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/TTAGFHG.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
+  },
+  {
+    "name": "MBC Drama (United Arab Emirates) (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/g5PWnqp.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+  },
+  {
+    "name": "MBC Drama USA (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/g5PWnqp.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
+  },
+  {
+    "name": "MBC FM (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
+  },
+  {
+    "name": "MBC Iraq (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/D0LxiPE.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8"
+  },
+  {
+    "name": "MBC Masr (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
+  },
+  {
+    "name": "MBC Masr 2 (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/KHo7Gtn.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8"
+  },
+  {
+    "name": "MBC Masr Drama (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
+  },
+  {
+    "name": "MBC Masr USA (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
+  },
+  {
+    "name": "MBC Mood (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
+  },
+  {
+    "name": "MBC Persia",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+  },
+  {
+    "name": "MBC Persia",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
+  },
+  {
+    "name": "MBC+ Drama (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+  },
+  {
+    "name": "Rotana Cinema KSA (540p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/pGgp38I.png",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "Rotana Classic (540p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/pMMUvkt.png",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "Rotana Clip (540p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/nhREk0o.png",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "Rotana Music",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/2zFQbQi.png",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/xGDjlp5.png",
+    "url": "http://45.63.116.205/hls/stream1.m3u8"
+  },
+  {
+    "name": "Rotana Tarab Jordan City View (720p) [Not 24/7]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/NjgOBts.png",
+    "url": "http://45.63.116.205/hls3/stream1.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+  },
+  {
+    "name": "beIN Sports 1 Turk (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad"
+  },
+  {
+    "name": "beIN Sports English 1 (576p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/uqVwDrB.png",
+    "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+  },
+  {
+    "name": "beIN Sports English 2 (576p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/dWNbCyx.png",
+    "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+  },
+  {
+    "name": "beIN Sports English 3 (576p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/7bxQaJI.png",
+    "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+  }
+]
