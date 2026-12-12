@@ -78,6 +78,12 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
   },
   {
+    "name": "MBC Persia (1080p) [Geo]",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/4FXiyjn.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+  },
+  {
     "name": "MBC+ Drama (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/lxWdjXG.png",
@@ -94,12 +100,6 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/NjgOBts.png",
     "url": "http://45.63.116.205/hls3/stream1.m3u8"
-  },
-  {
-    "name": "MBC Persia",
-    "category": "MBC & Entertainment",
-    "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC Persia",
@@ -132,10 +132,16 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
   },
   {
-    "name": "beIN SPORTS XTRA",
+    "name": "beIN SPORTS XTRA (1080p)",
     "category": "beIN Sports",
-    "logo": "",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA",
@@ -159,36 +165,24 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol",
-    "category": "beIN Sports",
-    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
   },
   {
-    "name": "beIN Sports 1 Turk",
+    "name": "beIN Sports English 1 (576p)",
     "category": "beIN Sports",
-    "logo": "",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad"
-  },
-  {
-    "name": "beIN Sports English 1",
-    "category": "beIN Sports",
-    "logo": "",
+    "logo": "https://i.imgur.com/uqVwDrB.png",
     "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
   },
   {
-    "name": "beIN Sports English 2",
+    "name": "beIN Sports English 2 (576p)",
     "category": "beIN Sports",
-    "logo": "",
+    "logo": "https://i.imgur.com/dWNbCyx.png",
     "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
   },
   {
-    "name": "beIN Sports English 3",
+    "name": "beIN Sports English 3 (576p)",
     "category": "beIN Sports",
-    "logo": "",
+    "logo": "https://i.imgur.com/7bxQaJI.png",
     "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
   }
 ]
