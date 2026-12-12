@@ -1,0 +1,29 @@
+name: Auto Update Channels
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install aiohttp
+      - name: Run Scraper
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scraper.py
+      - name: Commit updated channels.json
+        run: |
+          git config user.name "AutoBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add channels.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update live channels" && git push)
