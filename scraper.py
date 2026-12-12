@@ -5,49 +5,50 @@ import re
 import os
 from urllib.parse import quote
 
-# 1. جميع الباقات المطلوبة بتغطية شاملة لأسمائها
+# 1. تغطية شاملة لكل صيغ أسماء الباقات (مع أو بدون مسافات ورموز)
 TARGET_CATEGORIES = {
     "beIN Sports": [
-        r"bein\s*sport", r"bein\s*hd", r"bein\s*fhd", r"bein\s*4k",
-        r"bein\s*max", r"bein\s*xtra", r"bein\s*extra", r"bein\s*afc",
-        r"bein\s*nba", r"bein\s*english", r"bein\s*\d+", r"بين\s*سبورت"
+        r"bein", r"بين\s*سبورت", r"بي\s*ان\s*سبورت"
     ],
     "OSN": [
-        r"\bosn\b", r"osn\s*movies", r"osn\s*yahala", r"osn\s*series",
-        r"osn\s*action", r"osn\s*kids", r"osn\s*comedy", r"osn\s*showcase"
+        r"\bosn\b", r"osn[\s_\-]", r"[\s_\-]osn", r"yahala", r"يا\s*هلا"
     ],
     "Alwan Sports": [
-        r"alwan\s*sport", r"alwan", r"الوان\s*سبورت", r"ألوان\s*سبورت"
+        r"alwan", r"الوان", r"ألوان"
     ],
     "StarzPlay": [
-        r"starz\s*play", r"starzplay", r"ستارز\s*بلاي"
+        r"starz", r"ستارز"
     ],
     "ART": [
-        r"\bart\b", r"art\s*aflam", r"art\s*hekayat", r"art\s*cinema",
-        r"art\s*حكايات", r"art\s*افلام", r"art\s*أفلام"
+        r"\bart\b", r"art[\s_\-](aflam|hekayat|cinema|1|2)", r"ايه\s*ار\s*تي", r"حكايات"
     ],
     "SSC Sports": [
-        r"\bssc\b", r"ssc\s*sport", r"ssc\s*extra", r"ssc\s*\d+"
+        r"\bssc\b", r"ssc[\s_\-]*\d+", r"ssc[\s_\-]*sport", r"ssc[\s_\-]*extra"
     ],
     "MBC & Entertainment": [
-        r"\bmbc\b", r"shahid", r"rotana", r"روتانا"
+        r"\bmbc\b", r"mbc[\s_\-]*\d+", r"shahid", r"rotana", r"روتانا"
     ],
 }
 
-# استبعاد القنوات المقيدة جغرافياً أو ذات الدقة المنخفضة أو غير العربية
+# استبعاد القنوات غير العربية أو المقيدة أو ضعيفة الدقة
 EXCLUDE_KEYWORDS = [
-    "geo-blocked", "france", "turkey", "tr:", "fr:", "es:", "usa:",
-    "low", "360p", "480p", "240p", " sd", "(sd)", "[sd]"
+    "geo-blocked", "france", "turkey", "tr:", "fr:", "es:", "usa:", "us:",
+    "uk:", "de:", "it:", "nl:", "pt:", "br:", "low", "360p", "480p", "240p",
+    " sd", "(sd)", "[sd]", "beinsports fr", "bein fr", "bein tr", "bein es", "bein us"
 ]
 
-# كلمات بحث موسّعة في GitHub
+# كلمات لفلترة أسماء ملفات M3U قبل تحميلها لتجنب تحميل آلاف الملفات الأجنبية
+ALLOWED_FILE_HINTS = [
+    "ar", "arab", "bein", "sport", "osn", "ssc", "mbc", "alwan", "starz",
+    "art", "iptv", "live", "all", "playlist", "index", "tv", "mix", "world", "channels"
+]
+
 REPO_QUERIES = [
     "arabic+iptv+m3u",
     "bein+sports+m3u",
     "osn+iptv+m3u",
     "iptv+ar+m3u",
     "starzplay+m3u",
-    "art+aflam+m3u",
     "alwan+sports+m3u",
 ]
 
@@ -57,13 +58,12 @@ BASE_M3U_URLS = [
 ]
 
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
-HEADERS = {"User-Agent": "Mozilla/5.0"}
+HEADERS = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
 if GITHUB_TOKEN:
     HEADERS["Authorization"] = f"token {GITHUB_TOKEN}"
 
 
 def quality_rank(name):
-    """ترتيب القنوات بحيث تظهر الدقة الأعلى أولاً"""
     n = name.lower()
     if any(k in n for k in ["4k", "uhd", "2160"]):
         return 0
@@ -74,8 +74,17 @@ def quality_rank(name):
     return 3
 
 
+def is_relevant_m3u(path):
+    p = path.lower()
+    if not p.endswith((".m3u", ".m3u8")):
+        return False
+    # تجاهل ملفات الدول الأجنبية في المستودعات الضخمة
+    if "/streams/" in p and not any(x in p for x in ["/ar", "/sa", "/qa", "/ae", "/eg", "/iq", "/kw", "/jo", "/lb"]):
+        return False
+    return any(hint in p for hint in ALLOWED_FILE_HINTS)
+
+
 async def search_github_repos(session):
-    """البحث العميق في أحدث المستودعات وجلب كل ملفات M3U حتى داخل المجلدات الفرعية"""
     raw_urls = set(BASE_M3U_URLS)
     seen_repos = set()
 
@@ -93,17 +102,20 @@ async def search_github_repos(session):
                     seen_repos.add(full_name)
                     branch = repo.get("default_branch", "main")
 
-                    # جلب شجرة الملفات بالكامل (شاملة المجلدات الفرعية)
                     tree_url = f"https://api.github.com/repos/{full_name}/git/trees/{branch}?recursive=1"
                     try:
                         async with session.get(tree_url, headers=HEADERS, timeout=10) as t_resp:
                             if t_resp.status == 200:
                                 tree_data = await t_resp.json()
+                                count_for_repo = 0
                                 for item in tree_data.get("tree", []):
                                     path = item.get("path", "")
-                                    if item.get("type") == "blob" and path.lower().endswith((".m3u", ".m3u8")):
+                                    if item.get("type") == "blob" and is_relevant_m3u(path):
                                         encoded_path = quote(path)
                                         raw_urls.add(f"https://raw.githubusercontent.com/{full_name}/{branch}/{encoded_path}")
+                                        count_for_repo += 1
+                                        if count_for_repo >= 15:  # حد أقصى لكل مستودع لمنع التضخم
+                                            break
                     except Exception:
                         continue
         except Exception:
@@ -151,8 +163,8 @@ def parse_m3u(content):
 async def check_stream(session, sem, ch):
     async with sem:
         try:
-            async with session.get(ch["url"], timeout=5, allow_redirects=True) as resp:
-                if resp.status == 200:
+            async with session.get(ch["url"], timeout=6, allow_redirects=True) as resp:
+                if resp.status in (200, 206):
                     return ch
         except Exception:
             pass
@@ -161,13 +173,12 @@ async def check_stream(session, sem, ch):
 
 async def main():
     connector = aiohttp.TCPConnector(ssl=False, limit=120)
-    async with aiohttp.ClientSession(connector=connector, headers={"User-Agent": "Mozilla/5.0"}) as session:
+    async with aiohttp.ClientSession(connector=connector, headers={"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}) as session:
         m3u_urls = await search_github_repos(session)
-        print(f"Found {len(m3u_urls)} M3U sources.")
+        print(f"Found {len(m3u_urls)} relevant M3U sources.")
         candidates = {}
 
-        # جلب القوائم بالتوازي لتسريع العملية
-        fetch_sem = asyncio.Semaphore(20)
+        fetch_sem = asyncio.Semaphore(15)
         async def fetch_m3u(u):
             async with fetch_sem:
                 try:
@@ -189,10 +200,7 @@ async def main():
         results = await asyncio.gather(*[check_stream(session, check_sem, ch) for ch in candidates.values()])
         working_channels = [ch for ch in results if ch is not None]
 
-        # ترتيب حسب القسم -> الدقة الأعلى أولاً -> الاسم
         working_channels.sort(key=lambda x: (x["category"], x["quality"], x["name"]))
-
-        # إزالة حقل quality الداخلي قبل الحفظ
         for ch in working_channels:
             ch.pop("quality", None)
 
