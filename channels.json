@@ -90,16 +90,16 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
   },
   {
-    "name": "MBC Persia (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/4FXiyjn.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
-  },
-  {
     "name": "MBC+ Drama (1080p) [Geo]",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/lxWdjXG.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+  },
+  {
+    "name": "MBC+ Power (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/SWa6PX4.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
   },
   {
     "name": "MBC+ Variety (1080p)",
@@ -126,6 +126,12 @@
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
+    "name": "MBC Persia",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+  },
+  {
     "name": "Rotana Cinema KSA (540p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/pGgp38I.png",
@@ -148,6 +154,18 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/2zFQbQi.png",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   },
   {
     "name": "beIN Sports 4 (1080p)",
@@ -258,6 +276,12 @@
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
   },
   {
+    "name": "beIN Sports (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/RLrMBlm.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
+  },
+  {
     "name": "beIN Sports 1 (720p)",
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/Vtk2cGI.png",
@@ -274,12 +298,6 @@
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/UYSMao3.png",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA",
-    "category": "beIN Sports",
-    "logo": "",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA",
@@ -303,25 +321,7 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol",
-    "category": "beIN Sports",
-    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "beIN Sports",
-    "category": "beIN Sports",
-    "logo": "",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 1 Turk",
-    "category": "beIN Sports",
-    "logo": "",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad"
   },
   {
     "name": "beIN Sports English 1",
