@@ -18,13 +18,13 @@
     "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
   },
   {
-    "name": "MBC Masr (1080p) [Geo]",
+    "name": "MBC Masr (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/o2elx0u.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
   },
   {
-    "name": "MBC Masr USA (1080p) [Geo]",
+    "name": "MBC Masr USA (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/o2elx0u.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
@@ -198,16 +198,28 @@
     "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
   },
   {
+    "name": "OSN Family (1080p)",
+    "category": "OSN",
+    "logo": "https://i.imgur.com/UHKrdBL.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+  },
+  {
+    "name": "OSN Yahala (1080p)",
+    "category": "OSN",
+    "logo": "https://i.imgur.com/FHyYEDC.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
+  },
+  {
+    "name": "OSN Yahala Bil Arabi (1080p)",
+    "category": "OSN",
+    "logo": "https://i.imgur.com/963jtZb.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
+  },
+  {
     "name": "OSN Mezze",
     "category": "OSN",
     "logo": "",
     "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8"
-  },
-  {
-    "name": "🇦🇪 OSN Family",
-    "category": "OSN",
-    "logo": "https://i.imgur.com/UHKrdBL.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
   },
   {
     "name": "🇦🇪 OSN Movies Action",
@@ -240,18 +252,6 @@
     "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8"
   },
   {
-    "name": "🇦🇪 OSN Yahala",
-    "category": "OSN",
-    "logo": "https://i.imgur.com/FHyYEDC.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
-  },
-  {
-    "name": "🇦🇪 OSN Yahala Bil Arabi",
-    "category": "OSN",
-    "logo": "https://i.imgur.com/963jtZb.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
-  },
-  {
     "name": "🇷🇺 OSN",
     "category": "OSN",
     "logo": "https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png",
@@ -280,6 +280,12 @@
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA en Espanol (1080p)",
@@ -336,6 +342,12 @@
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8"
   },
   {
+    "name": "beIN Sports 9 (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8"
+  },
+  {
     "name": "beIN Sports English 1 (1080p)",
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/uqVwDrB.png",
@@ -364,6 +376,54 @@
     "category": "beIN Sports",
     "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Drama 1 (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/d6AGFro.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Gourmet (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/Iqvl7GS.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Movies 1 Premiere (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/SmAq8yM.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
+  },
+  {
+    "name": "beIN Movies 2 Action (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/jMGd93V.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
+  },
+  {
+    "name": "beIN Movies 3 Drama (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/STmIWSa.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
+  },
+  {
+    "name": "beIN Movies 4 Family (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/CjFA3mj.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
+  },
+  {
+    "name": "beIN Series 1 (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/nCkbPOD.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8"
+  },
+  {
+    "name": "beIN Series 2 (720p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/c0B8bmf.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
   },
   {
     "name": "beIN Sports (720p)",
@@ -466,65 +526,5 @@
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/dWNbCyx.png",
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
-  },
-  {
-    "name": "beIN سبورتس إكسترا",
-    "category": "beIN Sports",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Drama 1",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/d6AGFro.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Gourmet",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/Iqvl7GS.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Movies 1 Premiere",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/SmAq8yM.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Movies 2 Action",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/jMGd93V.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Movies 3 Drama",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/STmIWSa.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Movies 4 Family",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/CjFA3mj.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Series 1",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/nCkbPOD.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Series 2",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/c0B8bmf.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
-  },
-  {
-    "name": "🇶🇦 beIN Sports 9",
-    "category": "beIN Sports",
-    "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8"
   }
 ]
