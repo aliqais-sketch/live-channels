@@ -36,6 +36,12 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
   },
   {
+    "name": "MBC FM (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
+  },
+  {
     "name": "MBC Masr (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/o2elx0u.png",
@@ -70,6 +76,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/lxWdjXG.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+  },
+  {
+    "name": "MBC+ Power (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/SWa6PX4.png",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
   },
   {
     "name": "MBC+ Variety (1080p)",
@@ -180,18 +192,6 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
   },
   {
-    "name": "🇦🇪 MBC FM",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lF8UxvR.png",
-    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
-  },
-  {
-    "name": "🇦🇪 MBC+ Power",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/SWa6PX4.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
-  },
-  {
     "name": "🇮🇳 MBC TV",
     "category": "MBC & Entertainment",
     "logo": "https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540",
@@ -282,100 +282,10 @@
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8"
   },
   {
-    "name": "beIN SPORTS XTRA (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
-    "name": "beIN Sports 1 Turk (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
-    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 2 Turk (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720",
-    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 3 Turk (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000",
-    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 4 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/vwAgJNi.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 5 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/2Rha5aY.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 6 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/0wBdLYb.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 7 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/iODFwZi.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 8 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/CaFEyVn.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8"
-  },
-  {
     "name": "beIN Sports 9 (1080p)",
     "category": "beIN Sports",
     "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports English 1 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/uqVwDrB.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports News (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/ZNjQzR5.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 1 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/O9lTxQA.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 2 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/08Y2CW1.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 3 (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8"
   },
   {
     "name": "beIN Drama 1 (720p)",
@@ -426,64 +336,10 @@
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
   },
   {
-    "name": "beIN Sports (720p)",
+    "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/RLrMBlm.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 1 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/Vtk2cGI.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 2 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/vUJZSvs.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports 3 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/UYSMao3.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 4 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 5 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 6 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 7 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 8 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8"
-  },
-  {
-    "name": "beIN Sports Xtra 9 (720p)",
-    "category": "beIN Sports",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8"
+    "logo": "",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA",
@@ -507,12 +363,168 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN Sports",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 1",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
   },
   {
     "name": "beIN Sports 1",
     "category": "beIN Sports",
     "logo": "",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 1 Turk",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 2",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 2",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+  },
+  {
+    "name": "beIN Sports 2 Turk",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 3",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 3 Turk",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 4",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 5",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 6",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 7",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 8",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports English 1",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports English 2",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
+  },
+  {
+    "name": "beIN Sports News",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 1",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 2",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 3",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 4",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 5",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 6",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 7",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 8",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8"
+  },
+  {
+    "name": "beIN Sports Xtra 9",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8"
   }
 ]
