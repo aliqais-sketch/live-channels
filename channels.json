@@ -6,6 +6,12 @@
     "url": "http://89.104.114.24:8080/art/index.m3u8"
   },
   {
+    "name": "Zee Alwan (1080p)",
+    "category": "Alwan Sports",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8"
+  },
+  {
     "name": "MBC 1 (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/CiA3plN.png",
@@ -48,7 +54,7 @@
     "url": "http://185.9.2.18/chid_378/index.m3u8"
   },
   {
-    "name": "MBC Drama (United Arab Emirates) (1080p)",
+    "name": "MBC Drama (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/g5PWnqp.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
@@ -58,6 +64,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/g5PWnqp.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
+  },
+  {
+    "name": "MBC FM (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
   },
   {
     "name": "MBC Iraq (1080p)",
@@ -84,10 +96,16 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
   },
   {
+    "name": "MBC Masr USA (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
+  },
+  {
     "name": "MBC Mood (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
   },
   {
     "name": "MBC+ Drama (1080p)",
@@ -100,6 +118,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/xGDjlp5.png",
     "url": "http://45.63.116.205/hls/stream1.m3u8"
+  },
+  {
+    "name": "Rotana FM KSA (720p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://rotanaradios.com/wp-content/uploads/2024/10/Asset-4.png",
+    "url": "https://hls.afintl.com/hls/stream.m3u8"
   },
   {
     "name": "Rotana Tarab Jordan City View (720p) [Not 24/7]",
@@ -123,12 +147,6 @@
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
-  },
-  {
-    "name": "MBC Persia",
-    "category": "MBC & Entertainment",
-    "logo": "",
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
@@ -136,6 +154,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/TTAGFHG.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
+  },
+  {
+    "name": "MBC فارس",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/4FXiyjn.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC لاود",
@@ -148,12 +172,6 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/o2elx0u.png",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"
-  },
-  {
-    "name": "MBC مود",
-    "category": "MBC & Entertainment",
-    "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
   },
   {
     "name": "Rotana Cinema KSA (540p)",
@@ -180,22 +198,10 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
   },
   {
-    "name": "🇦🇪 MBC FM",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lF8UxvR.png",
-    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
-  },
-  {
     "name": "🇮🇳 MBC TV",
     "category": "MBC & Entertainment",
     "logo": "https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540",
     "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
-  },
-  {
-    "name": "🇺🇸 MBC Masr USA",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/o2elx0u.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
   },
   {
     "name": "🇷🇺 OSN",
@@ -225,12 +231,6 @@
     "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
     "logo": "",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA",
-    "category": "beIN Sports",
-    "logo": "",
     "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8"
   },
   {
@@ -249,24 +249,18 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
   },
   {
-    "name": "beIN Sports 2",
+    "name": "beIN سبورتس إكسترا",
     "category": "beIN Sports",
-    "logo": "",
-    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
-  },
-  {
-    "name": "beIN Sports English 2",
-    "category": "beIN Sports",
-    "logo": "",
-    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
-  },
-  {
-    "name": "🇺🇸 beIN SPORTS XTRA en Espanol",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 ]
