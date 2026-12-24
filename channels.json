@@ -60,24 +60,6 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8"
   },
   {
-    "name": "MBC Drama (United Arab Emirates) (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/g5PWnqp.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
-  },
-  {
-    "name": "MBC Drama USA (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/g5PWnqp.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
-  },
-  {
-    "name": "MBC FM (1080p)",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lF8UxvR.png",
-    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
-  },
-  {
     "name": "MBC Iraq (1080p) [Geo]",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/D0LxiPE.png",
@@ -96,18 +78,6 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8"
   },
   {
-    "name": "MBC Masr Drama (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
-  },
-  {
-    "name": "MBC Masr USA (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/o2elx0u.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
-  },
-  {
     "name": "MBC Max (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/A02CptP.png",
@@ -118,18 +88,6 @@
     "category": "MBC & Entertainment",
     "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
-  },
-  {
-    "name": "MBC Persia (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/4FXiyjn.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
-  },
-  {
-    "name": "MBC+ Drama (1080p) [Geo]",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lxWdjXG.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
   },
   {
     "name": "MBC+ Power (1080p)",
@@ -177,6 +135,12 @@
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+  },
+  {
+    "name": "MBC Persia",
+    "category": "MBC & Entertainment",
+    "logo": "",
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
@@ -184,6 +148,18 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/TTAGFHG.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
+  },
+  {
+    "name": "MBC دراما",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/g5PWnqp.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+  },
+  {
+    "name": "MBC دراما أمريكا",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/g5PWnqp.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
   },
   {
     "name": "MBC لاود",
@@ -198,16 +174,16 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"
   },
   {
-    "name": "Rotana Cinema KSA (540p)",
+    "name": "MBC مصر دراما",
     "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/pGgp38I.png",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
+    "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
   },
   {
-    "name": "Rotana Classic (540p)",
+    "name": "MBC+ دراما",
     "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/pMMUvkt.png",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
   },
   {
     "name": "Rotana Clip (540p)",
@@ -222,10 +198,34 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
   },
   {
+    "name": "روتانا سينما",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/pGgp38I.png",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "روتانا كلاسيك",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/pMMUvkt.png",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "🇦🇪 MBC FM",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
+  },
+  {
     "name": "🇮🇳 MBC TV",
     "category": "MBC & Entertainment",
     "logo": "https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540",
     "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
+  },
+  {
+    "name": "🇺🇸 MBC Masr USA",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
   },
   {
     "name": "OSN Family (1080p)",
@@ -334,6 +334,12 @@
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/c0B8bmf.png",
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA",
+    "category": "beIN Sports",
+    "logo": "",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA",
@@ -526,11 +532,5 @@
     "category": "beIN Sports",
     "logo": "",
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8"
-  },
-  {
-    "name": "beIN سبورتس إكسترا",
-    "category": "beIN Sports",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 ]
