@@ -90,12 +90,6 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
   },
   {
-    "name": "MBC Masr USA (1080p)",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/o2elx0u.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
-  },
-  {
     "name": "MBC Max (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/A02CptP.png",
@@ -156,16 +150,16 @@
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
+    "name": "MBC Persia",
+    "category": "MBC & Entertainment",
+    "logo": "",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+  },
+  {
     "name": "MBC بوليوود",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/TTAGFHG.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
-  },
-  {
-    "name": "MBC فارس",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/4FXiyjn.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC لاود",
@@ -214,6 +208,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540",
     "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
+  },
+  {
+    "name": "🇺🇸 MBC Masr USA",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
   },
   {
     "name": "OSN Family (1080p)",
@@ -268,12 +268,6 @@
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   },
   {
     "name": "beIN Sports 1 Turk (1080p)",
@@ -514,5 +508,11 @@
     "category": "beIN Sports",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "🇺🇸 beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   }
 ]
