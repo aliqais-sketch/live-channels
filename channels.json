@@ -48,12 +48,6 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8"
   },
   {
-    "name": "MBC+ Drama (1080p)",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lxWdjXG.png",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8"
-  },
-  {
     "name": "MBC+ Variety (1080p)",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/SfA0YaR.png",
@@ -192,10 +186,28 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
   },
   {
+    "name": "روتانا خليجية",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/6HMluzv.png",
+    "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8"
+  },
+  {
+    "name": "روتانا دراما",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/btnhPjZ.png",
+    "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8"
+  },
+  {
     "name": "روتانا سينما",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/pGgp38I.png",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "روتانا سينما مصر",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/dGlKoLW.png",
+    "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8"
   },
   {
     "name": "روتانا كلاسيك",
@@ -208,6 +220,18 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/nhREk0o.png",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8"
+  },
+  {
+    "name": "روتانا كوميدي",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/IlT8U6S.png",
+    "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8"
+  },
+  {
+    "name": "روتانا موسيقى",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/2zFQbQi.png",
+    "url": "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8"
   },
   {
     "name": "🇦🇪 MBC FM",
@@ -280,6 +304,18 @@
     "category": "beIN Sports",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   },
   {
     "name": "beIN Sports 1 Turk (1080p)",
@@ -516,15 +552,15 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
   },
   {
-    "name": "beIN سبورتس إكسترا",
+    "name": "beIN Sports 2",
     "category": "beIN Sports",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+    "logo": "",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
   },
   {
-    "name": "🇺🇸 beIN SPORTS XTRA en Espanol",
+    "name": "beIN Sports English 2",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+    "logo": "https://i.imgur.com/dWNbCyx.png",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
   }
 ]
