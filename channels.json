@@ -117,12 +117,6 @@
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
-  },
-  {
-    "name": "MBC Persia",
-    "category": "MBC & Entertainment",
-    "logo": "",
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
@@ -148,6 +142,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/g5PWnqp.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
+  },
+  {
+    "name": "MBC فارس",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/4FXiyjn.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC لاود",
