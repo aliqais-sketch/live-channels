@@ -243,12 +243,6 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol",
-    "category": "beIN Sports",
-    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
   },
   {
@@ -256,5 +250,11 @@
     "category": "beIN Sports",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "🇺🇸 beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   }
 ]
