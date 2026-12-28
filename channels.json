@@ -102,6 +102,12 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
   },
   {
+    "name": "MBC+ Drama (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+  },
+  {
     "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/xGDjlp5.png",
@@ -154,12 +160,6 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/o2elx0u.png",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"
-  },
-  {
-    "name": "MBC+ دراما",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/lxWdjXG.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
   },
   {
     "name": "Rotana Cinema KSA (540p)",
@@ -222,18 +222,6 @@
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
   },
   {
-    "name": "beIN SPORTS XTRA (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
     "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
     "logo": "",
@@ -255,6 +243,18 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN سبورتس إكسترا",
+    "category": "beIN Sports",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 ]
