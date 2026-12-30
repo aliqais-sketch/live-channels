@@ -36,6 +36,12 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
   },
   {
+    "name": "MBC Masr USA (1080p)",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
+  },
+  {
     "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/xGDjlp5.png",
@@ -90,12 +96,6 @@
     "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
-    "name": "MBC Persia",
-    "category": "MBC & Entertainment",
-    "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
-  },
-  {
     "name": "MBC العراق",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/D0LxiPE.png",
@@ -118,6 +118,12 @@
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/g5PWnqp.png",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
+  },
+  {
+    "name": "MBC فارس",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/4FXiyjn.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC لاود",
@@ -192,18 +198,6 @@
     "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
   },
   {
-    "name": "🇺🇸 MBC Masr USA",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/o2elx0u.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
-  },
-  {
-    "name": "🇷🇺 OSN",
-    "category": "OSN",
-    "logo": "https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png",
-    "url": "http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8"
-  },
-  {
     "name": "🇺🇸 Starz Comedy",
     "category": "StarzPlay",
     "logo": "https://i.imgur.com/JpKvjZe.png",
@@ -220,6 +214,12 @@
     "category": "StarzPlay",
     "logo": "https://i.imgur.com/N7oSm4d.png",
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA",
@@ -250,11 +250,5 @@
     "category": "beIN Sports",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "🇺🇸 beIN SPORTS XTRA en Espanol",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   }
 ]
