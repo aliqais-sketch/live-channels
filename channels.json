@@ -135,13 +135,13 @@
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+    "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC بوليوود",
@@ -222,10 +222,10 @@
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
   },
   {
-    "name": "beIN SPORTS XTRA en Espanol (1080p)",
+    "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+    "logo": "",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA",
@@ -249,6 +249,12 @@
     "name": "beIN SPORTS XTRA en Espanol",
     "category": "beIN Sports",
     "logo": "",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
   },
   {
@@ -260,13 +266,7 @@
   {
     "name": "beIN Sports English 2",
     "category": "beIN Sports",
-    "logo": "https://i.imgur.com/dWNbCyx.png",
+    "logo": "",
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
-  },
-  {
-    "name": "beIN سبورتس إكسترا",
-    "category": "beIN Sports",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 ]
