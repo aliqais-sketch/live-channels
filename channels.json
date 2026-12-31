@@ -1,5 +1,17 @@
 [
   {
+    "name": "Share Alike (VF) S01 E05 L’art et la manière de faire des profits",
+    "category": "ART",
+    "logo": "",
+    "url": "https://videos.domainepublic.net/static/streaming-playlists/hls/ede03b82-6b33-4d71-972a-d099ffc3fb19/1129ed0c-73a1-4e12-ad05-e6835b8d6a64-master.m3u8"
+  },
+  {
+    "name": "Share Alike S01 E05 The art of profitability",
+    "category": "ART",
+    "logo": "",
+    "url": "https://videos.domainepublic.net/static/streaming-playlists/hls/09bd581e-b4ed-427f-8537-c09326a9750c/cfe6dde6-b6f5-4834-adb1-8f12c0ce80eb-master.m3u8"
+  },
+  {
     "name": "🇷🇺 ART",
     "category": "ART",
     "logo": "https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp",
@@ -87,13 +99,13 @@
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+    "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
   },
   {
     "name": "MBC Persia",
     "category": "MBC & Entertainment",
     "logo": "",
-    "url": "https://hls.mbcpersia.live/hls/stream.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
   },
   {
     "name": "MBC العراق",
@@ -222,18 +234,6 @@
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
   },
   {
-    "name": "beIN SPORTS XTRA (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "beIN SPORTS XTRA en Espanol (1080p)",
-    "category": "beIN Sports",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
     "name": "beIN SPORTS XTRA",
     "category": "beIN Sports",
     "logo": "",
@@ -256,5 +256,17 @@
     "category": "beIN Sports",
     "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "beIN سبورتس إكسترا",
+    "category": "beIN Sports",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "🇺🇸 beIN SPORTS XTRA en Espanol",
+    "category": "beIN Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
   }
 ]
