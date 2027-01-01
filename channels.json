@@ -48,12 +48,6 @@
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
   },
   {
-    "name": "MBC Masr USA (1080p)",
-    "category": "MBC & Entertainment",
-    "logo": "https://i.imgur.com/o2elx0u.png",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
-  },
-  {
     "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
     "category": "MBC & Entertainment",
     "logo": "https://i.imgur.com/xGDjlp5.png",
@@ -210,6 +204,12 @@
     "url": "https://cdn.pishow.tv/ott/live/1017/master.m3u8"
   },
   {
+    "name": "🇺🇸 MBC Masr USA",
+    "category": "MBC & Entertainment",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8"
+  },
+  {
     "name": "🇷🇺 OSN",
     "category": "OSN",
     "logo": "https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png",
@@ -232,6 +232,12 @@
     "category": "StarzPlay",
     "logo": "https://i.imgur.com/N7oSm4d.png",
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
+  },
+  {
+    "name": "beIN SPORTS XTRA (1080p)",
+    "category": "beIN Sports",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   },
   {
     "name": "beIN SPORTS XTRA en Espanol (1080p)",
@@ -262,11 +268,5 @@
     "category": "beIN Sports",
     "logo": "",
     "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "beIN سبورتس إكسترا",
-    "category": "beIN Sports",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 ]
